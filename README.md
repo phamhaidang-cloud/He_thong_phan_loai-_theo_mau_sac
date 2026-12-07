@@ -405,8 +405,6 @@ ROI mặc định 224×224, đặt giữa khung hình 640×480. Kernel làm mờ
 | Mạch và PCB | EasyEDA |
 | Cơ khí | CAD, in 3D FDM bằng PETG |
 
-📄 Ghi chú kỹ thuật chi tiết và lịch sử phiên bản (V3 → V3.3): [ColorSortHMI/README.md](ColorSortHMI/README.md)
-
 ---
 
 ## 👥 Thành viên
