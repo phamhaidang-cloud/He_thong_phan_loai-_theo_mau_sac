@@ -3,7 +3,6 @@
 > Băng tải phân loại sản phẩm tự động theo màu **đỏ / vàng / xanh dương**, ứng dụng **xử lý ảnh HSV**, **mạng ResNet18 (ONNX)**, vi điều khiển **ESP32** và giao diện giám sát **C# WinForms** qua **WiFi TCP**.
 
 **Học phần:** 2627I_EMA3148_1, Trường Đại học Công nghệ, ĐHQG Hà Nội (2026)
-**Phiên bản mã nguồn:** `v3.4` (cảm biến IR3 tích cực mức thấp, có 2 INA219)
 
 ---
 
@@ -400,7 +399,7 @@ ROI mặc định 224×224, đặt giữa khung hình 640×480. Kernel làm mờ
 | Mục đích | Công cụ |
 |---|---|
 | Firmware | Arduino IDE, Arduino-ESP32 core 3.x |
-| Phần mềm giám sát | Visual Studio 2022, C# .NET 8 WinForms |
+| Phần mềm giám sát | Visual Studio 2026, C# .NET 8 WinForms |
 | Xử lý ảnh / AI | OpenCvSharp4, ONNX Runtime, PyTorch (huấn luyện ResNet18) |
 | Mạch và PCB | EasyEDA |
 | Cơ khí | CAD, in 3D FDM bằng PETG |
@@ -409,10 +408,10 @@ ROI mặc định 224×224, đặt giữa khung hình 640×480. Kernel làm mờ
 
 ## 👥 Thành viên
 
-| Họ và tên | MSSV |
-|---|---|
-| Nguyễn Đình Trung | 23021367 |
-| Phạm Thanh Triều | 23021363 |
-| Nguyễn Hoàng Tuyển | 23021351 |
+| Họ và tên | MSSV | Phân công công việc |
+|---|---|---|
+| Phạm Thanh Triều | 23021363 | Thiết kế app giao diện, cơ cấu chấp hành, truyền thông |
+| Nguyễn Hoàng Tuyển | 23021351 | Thiết kế mạch điện tử, thuật toán điều khiển |
+| Nguyễn Đình Trung | 23021367 | Điều chỉnh hệ thống phân biệt màu sắc, truyền thông giao tiếp ||
 
 **Giảng viên hướng dẫn:** NCS. Nguyễn Tất Việt, NCS. Nguyễn Quốc Trưởng
